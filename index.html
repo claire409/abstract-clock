@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Clock</title>
+    <style>
+      body { margin: 0; padding: 0; background: #f6f1e9; color: #3a3a3a; font-family: Helvetica, Arial, sans-serif; }
+      main { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      #clock canvas { display: block; }
+      .key { margin: 0 0 24px; font-size: 14px; letter-spacing: 0.03em; opacity: 0.7; }
+    </style>
+    <script src="p5.min.js"></script>
+    <script src="sketch.js"></script>
+  </head>
+  <body>
+    <main>
+      <div id="clock"></div>
+      <p class="key">petals = hours &nbsp;·&nbsp; growing petal = minutes &nbsp;·&nbsp; dot = seconds</p>
+    </main>
+  </body>
+</html>
